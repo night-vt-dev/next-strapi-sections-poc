@@ -1,0 +1,5 @@
+:root { --bg:#fff; --text:#111; --accent:#6b5cff; }
+html,body { background:var(--bg); color:var(--text); }
+a { color: var(--accent); text-decoration:none }
+a:hover { text-decoration:underline }
+code, pre { background:#f6f6ff; padding:.15rem .35rem; border-radius:4px }
